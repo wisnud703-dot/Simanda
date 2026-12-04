@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 6L108 24V60C108 89 87 107 60 115C33 107 12 89 12 60V24L60 6Z" fill="url(#g1)" stroke="#D97706" stroke-width="4"/>
+  <circle cx="60" cy="48" r="18" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+  <path d="M32 82C42 73 50 73 60 82C70 91 78 91 88 82" stroke="#CCFBF1" stroke-width="4" stroke-linecap="round"/>
+  <text x="60" y="54" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="14" fill="#0F766E">YK</text>
+  <text x="60" y="102" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="9" fill="#FEF3C7">JEMBRANA</text>
+</svg>
